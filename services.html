@@ -1,0 +1,526 @@
+<!DOCTYPE html><html lang="he" dir="rtl"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>שירותי נגרייה מקצועיים — נגריית מבורך ובניו</title>
+<meta name="description" content="גלו את מגוון שירותי הנגרייה המותאמים אישית של נגריית מבורך ובניו: ארונות מטבח, ספריות בנויות, רהיטים מעוצבים ועוד. צרו קשר עוד היום!">
+<meta name="keywords" content="נגרייה, נגריית מבורך ובניו, נגרייה מותאמת אישית בישראל, נגר לשיפוץ דירה, ארונות מטבח">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon-512x512.png">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+/* Zappy Attribution Header Styles */
+.zappy-header {
+  position: static;
+  width: 100%;
+  background: white;
+  box-shadow: 0px 4px 19px 0px rgba(0,0,0,0.04);
+  padding: 16px 10px;
+  text-align: center;
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  color: #4a4a4a;
+  line-height: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 21px;
+}
+
+    .zappy-header p {
+      margin: 0;
+      padding: 0;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 21px;
+      white-space: nowrap;
+      display: inline-block;
+      vertical-align: baseline;
+      margin-bottom: 0 !important;
+    }
+
+.zappy-header .zappy-link {
+  font-weight: 700;
+  color: #4a4a4a;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.zappy-header .zappy-link:hover {
+  opacity: 0.7;
+}</style>
+    <!-- Cookie Consent -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3/dist/cookieconsent.css" />
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3/dist/cookieconsent.umd.js"></script>
+    <!-- Mickidum Accessibility Toolbar -->
+    <script src="https://cdn.jsdelivr.net/gh/mickidum/acc_toolbar/acctoolbar/acctoolbar.min.js"></script>
+<!-- Zappy Analytics -->
+<script>
+(function() {
+  'use strict';
+  
+  // Configuration
+  var config = {
+    websiteId: '65aca939-5a4b-4448-8030-59045148a2d8',
+    apiUrl: 'https://api.zappy5.com/api/analytics/track',
+    sessionDuration: 30 * 60 * 1000, // 30 minutes
+    visitorDuration: 30 * 24 * 60 * 60 * 1000, // 30 days
+    trackPageViews: true,
+    trackClicks: true,
+    trackFormSubmissions: true
+  };
+  
+  // Generate or retrieve persistent visitor ID (30 days)
+  function getVisitorId() {
+    var visitorKey = 'zappy_visitor_' + config.websiteId;
+    var visitor = null;
+    
+    try {
+      visitor = localStorage.getItem(visitorKey);
+      if (visitor) {
+        var visitorData = JSON.parse(visitor);
+        var now = Date.now();
+        
+        // Check if visitor ID is still valid (30 days)
+        if (now - visitorData.created < config.visitorDuration) {
+          // Update last seen timestamp
+          visitorData.lastSeen = now;
+          localStorage.setItem(visitorKey, JSON.stringify(visitorData));
+          return visitorData.id;
+        }
+      }
+    } catch (e) {
+      console.warn('Zappy Analytics: LocalStorage not available');
+    }
+    
+    // Generate new visitor ID
+    var newVisitorId = 'zv_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+    
+    try {
+      localStorage.setItem(visitorKey, JSON.stringify({
+        id: newVisitorId,
+        created: Date.now(),
+        lastSeen: Date.now()
+      }));
+    } catch (e) {
+      // Continue without local storage
+    }
+    
+    return newVisitorId;
+  }
+  
+  // Generate or retrieve session ID (30 minutes)
+  function getSessionId() {
+    var sessionKey = 'zappy_session_' + config.websiteId;
+    var session = null;
+    
+    try {
+      session = sessionStorage.getItem(sessionKey);
+      if (session) {
+        var sessionData = JSON.parse(session);
+        var now = Date.now();
+        
+        // Check if session is still valid
+        if (now - sessionData.timestamp < config.sessionDuration) {
+          // Update timestamp
+          sessionData.timestamp = now;
+          sessionStorage.setItem(sessionKey, JSON.stringify(sessionData));
+          return sessionData.id;
+        }
+      }
+    } catch (e) {
+      console.warn('Zappy Analytics: SessionStorage not available');
+    }
+    
+    // Generate new session ID
+    var newSessionId = 'zs_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+    
+    try {
+      sessionStorage.setItem(sessionKey, JSON.stringify({
+        id: newSessionId,
+        timestamp: Date.now()
+      }));
+    } catch (e) {
+      // Continue without session storage
+    }
+    
+    return newSessionId;
+  }
+  
+  var visitorId = getVisitorId();
+  var sessionId = getSessionId();
+  
+  // Track an event
+  function trackEvent(eventType, data) {
+    data = data || {};
+    
+    var eventData = {
+      website_id: config.websiteId,
+      event_type: eventType,
+      page_path: window.location.pathname,
+      referrer: document.referrer || 'direct',
+      visitor_id: visitorId,
+      session_id: sessionId,
+      metadata: data
+    };
+    
+    // Use sendBeacon if available (better for page unload events)
+    if (navigator.sendBeacon) {
+      var blob = new Blob([JSON.stringify(eventData)], { type: 'application/json' });
+      navigator.sendBeacon(config.apiUrl, blob);
+    } else {
+      // Fallback to fetch
+      fetch(config.apiUrl, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(eventData),
+        keepalive: true
+      }).catch(function(error) {
+        console.warn('Zappy Analytics: Failed to track event', error);
+      });
+    }
+  }
+  
+  // Track page view
+  if (config.trackPageViews) {
+    trackEvent('pageview', {
+      title: document.title,
+      url: window.location.href
+    });
+  }
+  
+  // Track clicks on important elements
+  if (config.trackClicks) {
+    document.addEventListener('click', function(e) {
+      var target = e.target;
+      
+      // Track button clicks (counted as actions)
+      if (target.tagName === 'BUTTON' || target.closest('button')) {
+        var button = target.tagName === 'BUTTON' ? target : target.closest('button');
+        trackEvent('click', {
+          element: 'button',
+          text: button.textContent.trim().substring(0, 100),
+          id: button.id || null,
+          class: button.className || null
+        });
+      }
+      
+      // Track link clicks (navigation - not counted as actions)
+      else if (target.tagName === 'A' || target.closest('a')) {
+        var link = target.tagName === 'A' ? target : target.closest('a');
+        trackEvent('navigation', {
+          element: 'link',
+          text: link.textContent.trim().substring(0, 100),
+          href: link.href,
+          external: link.hostname !== window.location.hostname
+        });
+      }
+    }, true);
+  }
+  
+  // Track form submissions
+  if (config.trackFormSubmissions) {
+    document.addEventListener('submit', function(e) {
+      var form = e.target;
+      
+      trackEvent('form_submit', {
+        form_id: form.id || null,
+        form_name: form.name || null,
+        form_action: form.action || null,
+        form_method: form.method || 'GET'
+      });
+    }, true);
+  }
+  
+  // Track time on page (send on page unload)
+  var pageLoadTime = Date.now();
+  
+  window.addEventListener('beforeunload', function() {
+    var timeOnPage = Math.floor((Date.now() - pageLoadTime) / 1000); // in seconds
+    
+    trackEvent('page_unload', {
+      time_on_page: timeOnPage,
+      page_path: window.location.pathname
+    });
+  });
+  
+  // Expose tracking function globally for custom events
+  window.zappyAnalytics = {
+    track: trackEvent,
+    getVisitorId: function() { return visitorId; },
+    getSessionId: function() { return sessionId; }
+  };
+  
+})();
+</script>
+<!-- End Zappy Analytics -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Zappy Attribution Header -->
+<div id="zappy-attribution-header" class="zappy-header" style="display: none;">
+  <p>Happily created by&nbsp;<a href="https://zappy5.com" target="_blank" rel="noopener noreferrer" class="zappy-link">Zappy</a></p>
+</div>
+<nav class="navbar" id="navbar">
+<div class="container nav-container">
+<div class="nav-brand">
+<a href="/" class="logo-link">
+<img src="assets/logo.webp" alt="נגריית מבורך ובניו" class="logo" />
+</a>
+</div>
+<button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+<svg class="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+<path d="M3 12h18M3 6h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+</svg>
+<svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" style="display: none;">
+<path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+</svg>
+</button>
+<button class="phone-header-btn" aria-label="התקשרו אלינו">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+</svg>
+</button>
+<ul class="nav-menu" id="navMenu">
+<li><a href="/services">שירותים</a></li>
+<li><a href="/about">אודות</a></li>
+</ul>
+<div class="nav-cta-container">
+<li class="nav-cta-item"><a href="/contact" class="nav-cta-btn">צור קשר</a></li>
+</div>
+</div>
+</nav>
+<section class="page-header">
+<div class="container">
+<h1>שירותי נגרייה מקצועיים המותאמים לכל צורך</h1>
+<h3>נגריית מבורך ובניו מציעה מגוון רחב של פתרונות נגרות איכותיים לבית ולעסק</h3>
+</div>
+</section>
+<section class="services-detailed">
+<div class="container">
+<div class="service-detail">
+<div class="service-detail-content">
+<h2>ארונות מטבח מעוצבים ומותאמים אישית</h2>
+<p>המטבח הוא לב הבית, ואנחנו מבינים את החשיבות של תכנון נכון ועיצוב מושלם. נגריית מבורך ובניו מתמחה בבניית ארונות מטבח מותאמים אישית שמשלבים פונקציונליות מקסימלית עם אסתטיקה מודרנית. כל ארון מתוכנן בקפידה כדי למקסם את השימוש בשטח, עם מגירות עמוקות, מדפים מתכווננים ומנגנוני סגירה שקטים.</p>
+<p>אנו מציעים מגוון רחב של גימורים וחומרים: מעץ מלא טבעי דרך MDF איכותי ועד לכרט פורניר יוקרתי. כל פרויקט מטבח כולל תכנון מפורט, הדמיות תלת-ממדיות, ייצור מדויק בסדנה שלנו והתקנה מקצועית. אנחנו עובדים בשיתוף פעולה הדוק עם לקוחות ומעצבי פנים כדי להבטיח שהתוצאה הסופית תעלה על הציפיות.</p>
+<ul class="service-features">
+<li>תכנון מטבח תלת-ממדי מקצועי</li>
+<li>מגוון חומרים וגימורים איכותיים</li>
+<li>מנגנוני סגירה שקטים מבית Blum</li>
+<li>אחריות מלאה על כל העבודה</li>
+<li>התקנה מקצועית ומדויקת</li>
+</ul>
+</div>
+<div class="service-detail-image">
+<img data-placeholder="service-5" data-context="Stunning modern kitchen with custom white and wood-tone cabinets, marble countertops, integrated appliances, under-cabinet lighting, island with seating" src="assets/service-service-5.webp" alt="ארונות מטבח מעוצבים בנגריית מבורך ובניו">
+</div>
+</div>
+<div class="service-detail reverse">
+<div class="service-detail-content">
+<h2>ספריות בנויות ויחידות אחסון מותאמות</h2>
+<p>ספריות בנויות הן הפתרון המושלם למקסום שטח אחסון תוך שמירה על עיצוב אלגנטי ומסודר. נגריית מבורך ובניו מתמחה בבניית ספריות מותאמות אישית שמתאימות בצורה מושלמת לכל קיר וכל חלל. אנו יוצרים פתרונות אחסון חכמים שמשלבים מדפים פתוחים, מגירות סגורות וחללי תצוגה מעוצבים.</p>
+<p>כל ספרייה מתוכננת בהתאם לצרכים הספציפיים שלכם: גובה המדפים, עומק היחידה, סוג הגימור והאביזרים הנלווים. אנחנו מציעים פתרונות לסלון, לחדר עבודה, לחדרי ילדים ולכל חלל אחר בבית. הספריות שלנו בנויות מחומרים איכותיים ומיוצרות בדיוק מילימטרי כדי להבטיח התאמה מושלמת לקיר.</p>
+<ul class="service-features">
+<li>תכנון מותאם אישית לכל חלל</li>
+<li>מדפים מתכווננים לגמישות מקסימלית</li>
+<li>שילוב תאורה משולבת אופציונלי</li>
+<li>גימורים מגוונים - מעץ טבעי ועד לכה מבריקה</li>
+<li>התקנה יציבה ובטוחה לקיר</li>
+</ul>
+</div>
+<div class="service-detail-image">
+<img data-placeholder="service-6" data-context="Elegant floor-to-ceiling built-in bookshelf with integrated desk, natural wood finish, books displayed, modern lighting, organized shelving" src="assets/service-service-6.webp" alt="ספריות בנויות מעוצבות בנגריית מבורך ובניו">
+</div>
+</div>
+<div class="service-detail">
+<div class="service-detail-content">
+<h2>ארונות הזזה ומערכות אחסון לחדרי שינה</h2>
+<p>ארון הזזה מותאם אישית הוא ההשקעה המושלמת לחדר השינה. נגריית מבורך ובניו מציעה מערכות ארונות הזזה מתקדמות עם מנגנונים איכותיים, עיצוב פנימי חכם וגימורים יוקרתיים. כל ארון מתוכנן בדיוק לפי מידות החלל שלכם ולפי צרכי האחסון הספציפיים - תליות, מדפים, מגירות ואביזרים מיוחדים.</p>
+<p>אנחנו משתמשים במנגנוני הזזה שקטים ואיכותיים מבית מותגים מובילים, המבטיחים פעולה חלקה ושקטה לאורך שנים. העיצוב הפנימי של הארון מותאם אישית ויכול לכלול מגירות לתכשיטים, תליות מיוחדות לעניבות, מדפים לנעליים ועוד. הדלתות ניתנות לעיצוב במגוון חומרים: זכוכית, מראה, עץ או שילוב ביניהם.</p>
+<ul class="service-features">
+<li>מנגנוני הזזה שקטים ואיכותיים</li>
+<li>עיצוב פנימי מותאם אישית</li>
+<li>מגוון אפשרויות לדלתות - זכוכית, מראה, עץ</li>
+<li>תאורת LED פנימית אופציונלית</li>
+<li>ניצול מקסימלי של כל סנטימטר</li>
+</ul>
+</div>
+<div class="service-detail-image">
+<img data-placeholder="service-7" data-context="Luxurious walk-in closet with sliding doors, organized hanging space, shelving system, drawers, premium wood finish, LED lighting" src="assets/service-service-7.webp" alt="ארונות הזזה מותאמים אישית בנגריית מבורך ובניו">
+</div>
+</div>
+<div class="service-detail reverse">
+<div class="service-detail-content">
+<h2>רהיטים מותאמים אישית ופרויקטים מיוחדים</h2>
+<p>לכל בית יש צרכים ייחודיים, ולפעמים רהיטים סטנדרטיים פשוט לא מספקים את המענה. נגריית מבורך ובניו מתמחה ביצירת רהיטים מותאמים אישית שמשקפים את הסגנון האישי שלכם ומתאימים בדיוק לחלל שלכם. משולחנות אוכל מעוצבים דרך יחידות טלוויזיה בנויות ועד ספסלי אחסון ורהיטי כניסה - אנחנו יוצרים כל דבר.</p>
+<p>כל פרויקט מתחיל בשיחה מעמיקה להבנת הצרכים והחזון שלכם. אנחנו מציעים רעיונות יצירתיים, מכינים סקיצות ותוכניות מפורטות, ומלווים אתכם לאורך כל התהליך. הרהיטים שלנו מיוצרים מעץ מלא איכותי או מחומרים מודרניים אחרים, בהתאם להעדפותיכם. התוצאה היא רהיט ייחודי שמשדרג את הבית ומחזיק לשנים רבות.</p>
+<ul class="service-features">
+<li>ייעוץ ותכנון אישי</li>
+<li>שימוש בחומרי גלם איכותיים</li>
+<li>עבודת יד מקצועית ומדויקת</li>
+<li>גימורים בהתאמה אישית</li>
+<li>רהיטים ייחודיים שמשקפים את האישיות שלכם</li>
+</ul>
+</div>
+<div class="service-detail-image">
+<img data-placeholder="service-8" data-context="Beautiful custom-made wooden dining table with live edge, natural wood grain, elegant chairs, modern dining room setting" src="assets/service-service-8.webp" alt="רהיטים מותאמים אישית בנגריית מבורך ובניו">
+</div>
+</div>
+<div class="service-detail">
+<div class="service-detail-content">
+<h2>שיפוץ ושדרוג רהיטים קיימים</h2>
+<p>לא תמיד צריך לקנות חדש - לפעמים די בשיפוץ מקצועי כדי להחזיר רהיט לתפקוד מלא ולמראה חדש. נגריית מבורך ובניו מציעה שירותי שיפוץ ושדרוג לרהיטים קיימים, כולל החלפת דלתות ארונות, תיקון מגירות, שיפוץ משטחים ועוד. אנחנו יכולים גם לשדרג רהיטים ישנים עם גימורים חדשים, ידיות מעוצבות ומנגנונים מודרניים.</p>
+<p>השירות שלנו מתאים במיוחד לרהיטים איכותיים שנבנו היטב אך נראים מיושנים או נפגעו עם השנים. במקום להחליף את כל המטבח או הארון, אפשר לשפץ ולשדרג ולקבל מראה חדש לגמרי בעלות נמוכה יותר. אנחנו מציעים ייעוץ חינם לבחינת האפשרויות ומכינים הצעת מחיר מפורטת.</p>
+<ul class="service-features">
+<li>שיפוץ דלתות ומגירות</li>
+<li>החלפת משטחי עבודה</li>
+<li>צביעה וגימור מחדש</li>
+<li>שדרוג אביזרים ומנגנונים</li>
+<li>תיקון נזקים ושחזור</li>
+</ul>
+</div>
+<div class="service-detail-image">
+<img data-placeholder="service-9" data-context="Before and after comparison of furniture restoration, old wooden cabinet being refinished, sanding and varnishing process, professional craftsmanship" src="assets/service-service-9.webp" alt="שיפוץ ושדרוג רהיטים בנגריית מבורך ובניו">
+</div>
+</div>
+<div class="service-detail reverse">
+<div class="service-detail-content">
+<h2>פרויקטים מסחריים ועבודות נגרות לעסקים</h2>
+<p>נגריית מבורך ובניו מספקת גם פתרונות נגרות מקצועיים לעסקים, משרדים וחללים מסחריים. אנחנו מתמחים בבניית דלפקי קבלה, ריהוט משרדי מותאם אישית, יחידות תצוגה לחנויות, ספריות למשרדים ועוד. כל פרויקט מסחרי מתוכנן בהתאם לדרישות הספציפיות של העסק ובהתאמה לזהות המותג.</p>
+<p>אנחנו מבינים שבעסקים הזמן הוא כסף, ולכן אנחנו מתחייבים ללוחות זמנים קצרים ולעבודה יעילה. הצוות שלנו מנוסה בעבודה באתרים מסחריים ומקפיד על סדר, ניקיון ומינימום הפרעות לפעילות העסקית. אנחנו מציעים גם שירותי תחזוקה שוטפים ותיקונים מהירים לעסקים.</p>
+<ul class="service-features">
+<li>דלפקי קבלה ושירות</li>
+<li>ריהוט משרדי מותאם אישית</li>
+<li>יחידות תצוגה וארונות לחנויות</li>
+<li>עמידה בלוחות זמנים קצרים</li>
+<li>שירותי תחזוקה ותיקונים</li>
+</ul>
+</div>
+<div class="service-detail-image">
+<img data-placeholder="service-10" data-context="Modern office reception desk with custom woodwork, sleek design, professional finish, corporate environment, elegant lighting" src="assets/service-service-10.webp" alt="פרויקטים מסחריים בנגריית מבורך ובניו">
+</div>
+</div>
+</div>
+</section>
+<section class="why-choose-section">
+<div class="container">
+<h2>למה לבחור בשירותי הנגרייה שלנו?</h2>
+<div class="benefits-grid">
+<div class="benefit-card">
+<div class="benefit-icon">✓</div>
+<h3>ניסיון של שנים</h3>
+<p>צוות מקצועי עם ניסיון עשיר בכל סוגי עבודות הנגרות - מפרויקטים ביתיים קטנים ועד פרויקטים מסחריים גדולים.</p>
+</div>
+<div class="benefit-card">
+<div class="benefit-icon">✓</div>
+<h3>חומרים איכותיים</h3>
+<p>שימוש בחומרי גלם ברמה הגבוהה ביותר - עץ מלא, MDF איכותי, אביזרים ומנגנונים ממותגים מובילים.</p>
+</div>
+<div class="benefit-card">
+<div class="benefit-icon">✓</div>
+<h3>תכנון מקצועי</h3>
+<p>כל פרויקט מתחיל בתכנון מפורט והדמיות תלת-ממדיות כדי שתוכלו לראות בדיוק את התוצאה הסופית לפני תחילת העבודה.</p>
+</div>
+<div class="benefit-card">
+<div class="benefit-icon">✓</div>
+<h3>עמידה בזמנים</h3>
+<p>אנחנו מתחייבים ללוחות זמנים ברורים ועומדים בהם. הפרויקט שלכם יסתיים במועד המוסכם.</p>
+</div>
+<div class="benefit-card">
+<div class="benefit-icon">✓</div>
+<h3>אחריות מלאה</h3>
+<p>כל עבודה מגובה באחריות מלאה. אנחנו עומדים מאחורי האיכות שלנו ומספקים שירות לאחר המכירה.</p>
+</div>
+<div class="benefit-card">
+<div class="benefit-icon">✓</div>
+<h3>מחיר הוגן</h3>
+<p>הצעות מחיר שקופות וללא הפתעות. אתם מקבלים ערך אמיתי תמורת ההשקעה.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="cta-section">
+<div class="container">
+<h2>מעוניינים בשירותי נגרייה מקצועיים?</h2>
+<p>צרו איתנו קשר עוד היום לקבלת ייעוץ חינם והצעת מחיר מותאמת אישית. נגריית מבורך ובניו כאן כדי להפוך את הפרויקט שלכם למציאות.</p>
+<a href="/contact" class="btn-primary">קבלו הצעת מחיר חינם</a>
+</div>
+</section>
+<a href="https://wa.me/[whatsapp_number]" target="_blank" class="whatsapp-float" aria-label="WhatsApp" rel="noopener noreferrer">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+    <!-- Legal Footer -->
+    <footer class="legal-footer">
+      <div class="container">
+        <div class="footer-main">
+          <div class="all-rights-reserved">
+            <p>© 2025 נגריית מבורך ובניו. כל הזכויות שמורות.</p>
+          </div>
+          <div class="footer-social"><a href="https://facebook.com/[facebook_handle]" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+<a href="https://instagram.com/[instagram_handle]" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+<a href="https://wa.me/[whatsapp_number]" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a></div>
+          <div class="footer-legal">
+            <a href="privacy.html" aria-label="מדיניות פרטיות">
+              מדיניות פרטיות
+            </a>
+            <span class="separator">|</span>
+            <a href="accessibility.html" aria-label="נגישות">
+              נגישות
+            </a>
+            <span class="separator">|</span>
+            <a href="terms.html" aria-label="תנאי שימוש">
+              תנאי שימוש
+            </a>
+          </div>
+        </div>
+        <div class="zappy-attribution">
+          <p>נוצר באמצעות <a href="https://zappy5.com" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline;">Zappy</a></p>
+        </div>
+      </div>
+    </footer>
+
+
+<!-- Zappy Attribution Header Script -->
+<script>
+(function() {
+  var websiteId = '65aca939-5a4b-4448-8030-59045148a2d8';
+  
+  // Don't show header in preview mode
+  var currentUrl = window.location.href;
+  var isPreview = currentUrl.includes('/preview/') || 
+                  currentUrl.includes('/preview-fullscreen/') || 
+                  currentUrl.includes('localhost:5001') ||
+                  currentUrl.includes('localhost:3000');
+  
+  if (isPreview) {
+    return; // Exit early in preview mode
+  }
+  
+  fetch('https://api.zappy5.com/api/website/' + websiteId + '/tier')
+    .then(function(response) { return response.json(); })
+    .then(function(data) {
+      if (data.showAttribution) {
+        var header = document.getElementById('zappy-attribution-header');
+        if (header) {
+          header.style.display = 'block';
+        }
+      }
+    })
+    .catch(function(error) {
+      console.error('Failed to check tier:', error);
+    });
+})();
+</script>
+    <div data-integration="accessibility:toolbar"></div>
+    <script src="script.js"></script>
+</body></html>
